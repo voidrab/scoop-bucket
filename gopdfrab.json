@@ -1,0 +1,22 @@
+{
+    "version": "1.8.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/voidrab/gopdfrab/releases/download/v1.8.1/gopdfrab_1.8.1_windows_amd64.zip",
+            "bin": [
+                "gopdfrab.exe"
+            ],
+            "hash": "5a17483837b8abff5bca50e3150fea51a20d4f2d963411ec662cd538d05953d5"
+        },
+        "arm64": {
+            "url": "https://github.com/voidrab/gopdfrab/releases/download/v1.8.1/gopdfrab_1.8.1_windows_arm64.zip",
+            "bin": [
+                "gopdfrab.exe"
+            ],
+            "hash": "e304f20f0db4a10ba421d2ca9bed4b5fedfecb2949a7d379953fd8b22e48db76"
+        }
+    },
+    "homepage": "https://gopdfrab.voidrab.com",
+    "license": "AGPL-3.0-only",
+    "description": "Verify and convert PDF/A documents (PDF/A-1b, PDF/A-2b)"
+}
