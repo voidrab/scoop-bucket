@@ -1,19 +1,19 @@
 {
-    "version": "1.9.0",
+    "version": "1.10.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voidrab/gopdfrab/releases/download/v1.9.0/gopdfrab_1.9.0_windows_amd64.zip",
+            "url": "https://github.com/voidrab/gopdfrab/releases/download/v1.10.0/gopdfrab_1.10.0_windows_amd64.zip",
             "bin": [
                 "gopdfrab.exe"
             ],
-            "hash": "6b5ea55cdedf5b071a2128123a472386ab96a035ec03d8566ec9079993ef0d16"
+            "hash": "1829dd915da5bb560cdb4858ca0426eda9c918c75661ca261aff251fd42eca7b"
         },
         "arm64": {
-            "url": "https://github.com/voidrab/gopdfrab/releases/download/v1.9.0/gopdfrab_1.9.0_windows_arm64.zip",
+            "url": "https://github.com/voidrab/gopdfrab/releases/download/v1.10.0/gopdfrab_1.10.0_windows_arm64.zip",
             "bin": [
                 "gopdfrab.exe"
             ],
-            "hash": "ae98e69f5c294dbf672a0dbf398f8ccfa4fb4c9bfe45427eee37bc91b3ffc25f"
+            "hash": "aa7cd8c44b57b9c08973ac6cb776bec81a9da5ee4ecee6805ea108ac55c97c09"
         }
     },
     "homepage": "https://gopdfrab.voidrab.com",
